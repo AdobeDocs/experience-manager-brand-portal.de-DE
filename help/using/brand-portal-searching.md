@@ -43,11 +43,11 @@ Mit der Brand Portal-Suchfunktion können Sie relevante Assets schnell mit der O
 >
 >Sie können jedoch [Suchfilter zum Abrufen der Liste relevanter Sammlungen](#search-collection) verwenden.
 
-## Suchen von Assets mithilfe von Omnisearch {#search-assets-using-omnisearch}
+## Suchen von Assets mithilfe von OmniSearch {#search-assets-using-omnisearch}
 
 Gehen Sie wie folgt vor, um in Brand Portal nach Assets zu suchen:
 
-1. Klicken Sie auf der Symbolleiste auf **[!UICONTROL Suchen]** oder drücken Sie die **[!UICONTROL /]**-Taste (Schrägstrich), um Omnisearch zu starten.
+1. Klicken Sie auf der Symbolleiste auf das Symbol **[!UICONTROL Suchen]** oder drücken Sie die **[!UICONTROL /]**-Taste (Schrägstrich), um Omnisearch zu starten.
 
    ![](assets/omnisearchicon-1.png)
 
@@ -58,9 +58,9 @@ Gehen Sie wie folgt vor, um in Brand Portal nach Assets zu suchen:
    >[!NOTE]
    >
    >* In Omnisearch sind mindestens 3 Zeichen erforderlich, damit Suchvorschläge angezeigt werden.
-   >* Wenn Sie nach `mountain biking` suchen, gibt Omnisearch alle Assets in den Suchergebnissen zurück, für die sowohl `mountain` als auch `biking` in den Metadatenfeldern verfügbar sind. Zum Beispiel `mountain` im Feld `Title` und `biking` im Feld `Description`. Beide Begriffe müssen in den Metadatenfeldern verfügbar sein, damit sie in den Suchergebnissen angezeigt werden können. Omnisearch gibt das Asset jedoch in den Suchergebnissen selbst dann zurück, wenn im Metadatenfeld der Smart-Tags nur einer der beiden Begriffe verfügbar ist. Angenommen, ein Asset wurde als Smart-Tag `mountain`, in einem anderen Metadatenfeld fehlt jedoch `biking`. Dann suchen Sie nach `mountain biking`. Omnisearch gibt das Asset weiterhin in den Suchergebnissen zurück. Dieser Workflow stellt sicher, dass Assets mit relevanten Tags nicht übersehen werden.
+   >* Wenn Sie nach `mountain biking` suchen, gibt Omnisearch alle Assets in den Suchergebnissen zurück, für die sowohl `mountain` als auch `biking` in den Metadatenfeldern verfügbar sind. Zum Beispiel `mountain` im Feld `Title` und `biking` im Feld `Description`. Beide Begriffe müssen in den Metadatenfeldern verfügbar sein, damit sie in den Suchergebnissen angezeigt werden können. Omnisearch gibt das Asset jedoch in den Suchergebnissen selbst dann zurück, wenn im Metadatenfeld der Smart-Tags nur einer der beiden Begriffe verfügbar ist. Angenommen, ein Asset hat `mountain` als Smart-Tag, aber `biking` fehlt in einem anderen Metadatenfeld. Anschließend suchen Sie nach `mountain biking`. Omnisearch gibt das Asset weiterhin in den Suchergebnissen zurück. Dieser Workflow stellt sicher, dass Assets mit relevanten Tags nicht übersehen werden.
 
-1. Wählen Sie aus den entsprechenden Vorschlägen in der Dropdown-Liste aus, um schnell auf relevante Assets zuzugreifen.
+1. Select aus den entsprechenden Vorschlägen, die in der Dropdown-Liste angezeigt werden, um schnell auf relevante Assets zuzugreifen.
 
    ![](assets/assets-search-result.png)
 
@@ -76,7 +76,7 @@ Wenn Sie beispielsweise nach einem Bild suchen, können Sie auswählen, ob Sie e
 
 ![Bereich „Filter“ in Brand Portal](assets/file-type-search.png "Bereich „Filter“ in Brand Portal")
 
-Das Bedienfeld **[!UICONTROL Filter]** enthält einige Standardfacetten, z. B. **[!UICONTROL Pfad-Browser]**, **[!UICONTROL Dateityp]**, **[!UICONTROL Dateigröße]**, **[!UICONTROL Status]** und **[!UICONTROL Ausrichtung]**.
+Das Bedienfeld **[!UICONTROL Filter]** enthält einige Standardfacetten, z. B. - **[!UICONTROL Pfad-Browser]**, **[!UICONTROL Dateityp]**, **[!UICONTROL Dateigröße]**, **[!UICONTROL Status]** und **[!UICONTROL Ausrichtung]**.
 Sie können jedoch [benutzerdefinierte Suchfacetten hinzufügen](../using/brand-portal-search-facets.md) oder bestimmte aus dem Bedienfeld **[!UICONTROL Filter]** entfernen. Bearbeiten Sie einfach die Eigenschaften im zugrunde liegenden Suchformular. Siehe die Liste aller verfügbaren und verwendbaren [Suchprädikate in Brand Portal](../using/brand-portal-search-facets.md#list-of-search-predicates).
 
 So können Sie mit den verfügbaren [Suchfacetten](../using/brand-portal-search-facets.md) die Filter auf Ihre Suche anwenden:
@@ -88,15 +88,15 @@ So können Sie mit den verfügbaren [Suchfacetten](../using/brand-portal-search
 1. Wählen Sie im Bereich **[!UICONTROL Filter]** auf der linken Seite die entsprechenden Optionen aus, um die relevanten Filter anzuwenden.
 Verwenden Sie beispielsweise die folgenden Standardfilter:
 
-   * Nutzen Sie den **[!UICONTROL Pfadbrowser]** um Assets in einem bestimmten Verzeichnis zu suchen. Der Standardsuchpfad des Prädikats für Pfad-Browser lautet `/content/dam/mac/<tenant-id>/`. Dieser kann durch Bearbeiten des Standard-Suchformulars konfiguriert werden.
+   * Nutzen Sie den **[!UICONTROL Pfadbrowser]** um Assets in einem bestimmten Verzeichnis zu suchen. Der Standardsuchpfad des Prädikats für Pfad-Browser ist `/content/dam/mac/<tenant-id>/`. Dieser kann durch Bearbeiten des Standard-Suchformulars konfiguriert werden.
 
    >[!NOTE]
    >
-   >Für Benutzer ohne Administratorrechte zeigt der [!UICONTROL Pfad-Browser] im Bedienfeld [!UICONTROL Filter] nur die Inhaltsstruktur der Ordner (und der ihnen übergeordneten Ordner) an, die für sie freigegeben sind.\
+   >Für Benutzer ohne Administratorrechte zeigt der [!UICONTROL Pfad-Browser] im Bedienfeld [!UICONTROL Filter] nur die Inhaltsstruktur der Ordner (und der ihnen übergeordneten Ordner) an, die für sie freigegeben wurden.\
    >Administratoren können über den Pfadbrowser zu einem beliebigen Ordner in Brand Portal navigieren.
 
    * **[!UICONTROL Dateityp]**, um den Typ (Bild, Dokument, Multimedia, Archiv) der gesuchten Asset-Datei anzugeben. Darüber hinaus können Sie den Umfang Ihrer Suche einschränken. Geben Sie zum Beispiel den MIME-Typ (TIFF, Bitmap, GIMP-Bilder) für Bilder oder das Format (PDF oder MS® Word) für die Dokumente an.
-   * **[!UICONTROL Dateigröße]**, um nach Assets basierend auf ihrer Größe zu suchen. Sie können die untere und obere Grenze für den Größenbereich ausgeben, um Ihre Suche einzuschränken und die Maßeinheit für die Suche anzugeben.
+   * **[!UICONTROL Dateigröße]**, um nach Assets basierend auf ihrer Größe zu suchen. Sie können die untere und obere Grenze für den Größenbereich angeben, um Ihre Suche einzuschränken und die Maßeinheit für die Suche anzugeben.
    * **[!UICONTROL Status]**, um basierend auf dem Asset-Status, z. B. Genehmigung (Genehmigt, Änderung angefordert, Abgelehnt, Ausstehend) und Ablauf, nach Assets zu suchen.
    * **[!UICONTROL Durchschnittliche Bewertung]**, um nach Assets, basierend auf ihrer Bewertung, zu suchen.
    * **[!UICONTROL Ausrichtung]**, um nach Assets, basierend auf ihrer Ausrichtung (horizontal, vertikal, quadratisch), zu suchen.
@@ -105,12 +105,12 @@ Verwenden Sie beispielsweise die folgenden Standardfilter:
 
    Sie können im Bedienfeld „Filter“ [benutzerdefinierte Suchfacetten](../using/brand-portal-search-facets.md) verwenden, indem Sie das zugrunde liegende Suchformular bearbeiten.
 
-   * **[!UICONTROL Eigenschaftsprädikat]** ermöglicht es Ihnen, bei Verwendung im Suchformular nach Assets zu suchen, die mit einer Metadateneigenschaft übereinstimmen, der das Prädikat zugeordnet ist.\
+   * Mit dem **[!UICONTROL Eigenschaftsprädikat]** können Sie bei Verwendung im Suchformular nach Assets suchen, die mit einer Metadateneigenschaft übereinstimmen, der das Prädikat zugeordnet ist.\
      Wenn beispielsweise das Eigenschaftsprädikat `jcr:content/metadata/dc:title` zugeordnet ist, können Sie Assets auf Grundlage ihres Titels suchen.\
      Das [!UICONTROL Eigenschaftsprädikat] unterstützt die Textsuche nach Folgendem:
 
      **Teilsätze**
-     Um die Asset-Suche mithilfe teilweiser Sätze im Eigenschaftsprädikat zuzulassen, aktivieren Sie im Suchformular **[!UICONTROL Kontrollkästchen]** Teilsuche“. Mit dieser Methode können Sie nach den gewünschten Assets suchen, auch wenn Sie nicht die genauen Wörter oder Ausdrücke angeben, die in den Asset-Metadaten verwendet werden.
+     Um die Asset-Suche mithilfe teilweiser Sätze im Eigenschaftsprädikat zuzulassen, aktivieren Sie im Suchformular das Kontrollkästchen **[!UICONTROL Teilsuche]**. Mit dieser Methode können Sie nach den gewünschten Assets suchen, auch wenn Sie nicht die genauen Wörter oder Ausdrücke angeben, die in den Asset-Metadaten verwendet werden.
 
      >[!NOTE]
      >
@@ -121,15 +121,15 @@ Verwenden Sie beispielsweise die folgenden Standardfilter:
      >* `jcr:content/metadata/dc:format`
 
      Sie haben folgende Möglichkeiten:
-     * Geben Sie ein Wort im Suchbegriff in der Facette im Bedienfeld Filter an. Wenn Sie beispielsweise nach dem Begriff **klettern** suchen (und das Eigenschaftsprädikat der `dc:title` Eigenschaft zugeordnet ist), werden alle Assets mit dem Wort **klettern** im Titelsatz zurückgegeben.
-     * Geben Sie einen Teil des Wortes ein, das im Suchbegriff vorkommt, und füllen Sie die Lücken mit einem Platzhalterzeichen (&#42;).
-       Zum Beispiel gibt die Suche nach:
+     * Geben Sie ein Wort im Suchbegriff in der Facette im Bedienfeld Filter an. Wenn Sie beispielsweise nach dem Begriff **klettern** suchen (und das Eigenschaftsprädikat der Eigenschaft `dc:title` zugeordnet ist), werden alle Assets mit dem Wort **klettern** im Titelsatz zurückgegeben.
+     * Geben Sie einen Teil des Wortes ein, das im Suchbegriff vorkommt, und füllen Sie die Lücken mit dem Platzhalterzeichen (&#42;).
+       Zum Beispiel die Suche nach:
        * **klettern&#42;** alle Elemente zurück, deren Titelphrase Wörter enthält, die mit der Zeichenfolge „klettern“ beginnen.
        * **&#42;klettern** gibt alle Elemente zurück, deren Titelphrase Wörter enthält, die mit den Zeichen „klettern“ enden.
        * **&#42;klettern&#42;** gibt alle Elemente zurück, deren Titelphrase Wörter enthält, die die Zeichenfolge „klettern“ enthalten.
 
      **Text ohne Unterscheidung von Groß- und Kleinschreibung**
-     Sie können die Suche ohne Unterscheidung von Groß- und Kleinschreibung im Eigenschaftsprädikat zulassen. Aktivieren Sie einfach das **[!UICONTROL Groß-/Kleinschreibung ignorieren]** im Suchformular. Standardmäßig wird bei der Textsuche im Eigenschaftsprädikat zwischen Groß- und Kleinschreibung unterschieden.
+     Sie können die Suche ohne Unterscheidung von Groß- und Kleinschreibung im Eigenschaftsprädikat zulassen. Aktivieren Sie einfach das Kontrollkästchen **[!UICONTROL Groß-/Kleinschreibung ignorieren]** im Suchformular. Standardmäßig wird bei der Textsuche im Eigenschaftsprädikat zwischen Groß- und Kleinschreibung unterschieden.
 
    >[!NOTE]
    >
@@ -143,21 +143,21 @@ Verwenden Sie beispielsweise die folgenden Standardfilter:
 
    Asset-Suchergebnis mit der Anzahl der Suchergebnisse.
 
-1. Sie können einfach zu einem Element in den Suchergebnissen navigieren und mit der Schaltfläche „Zurück“ in Ihrem Browser zum selben Suchergebnis zurückkehren, ohne die Suchabfrage erneut starten zu müssen.
+1. Sie können einfach zu einem Element in den Suchergebnissen navigieren und mit der Schaltfläche „Zurück“ in Ihrem Browser zum selben Suchergebnis zurückkehren, ohne die Suchanfrage erneut starten zu müssen.
 
-## Suchen als Smart-Sammlung speichern {#save-your-searches-as-smart-collection}
+## Speichern Sie Ihre Suchen als Smart-Sammlung {#save-your-searches-as-smart-collection}
 
 Sie können die Sucheinstellungen als Smart-Sammlung speichern, um dieselbe Suche schnell wiederholen zu können, ohne dieselben Einstellungen später wiederholen zu müssen. Sie können jedoch keine Suchfilter in einer Sammlung anwenden.
 
 So speichern Sie die Sucheinstellungen als Smart-Sammlung:
 
-1. Klicken Sie **[!UICONTROL Smart-Sammlung speichern]** und geben Sie einen Namen für die Smart-Sammlung ein.
+1. Klicken Sie auf **[!UICONTROL Smart-Sammlung speichern]** und geben Sie einen Namen für die Smart-Sammlung an.
 
    Damit die Smart-Sammlung von allen Benutzern verwendet werden kann, aktivieren Sie die Option **[!UICONTROL Öffentlich]**. Eine Meldung bestätigt, dass die Smart-Sammlung erstellt und zur Liste der gespeicherten Suchen hinzugefügt wurde.
 
    >[!NOTE]
    >
-   >Sie können Benutzerinnen und Benutzer ohne Administratorrechte daran hindern, Smart-Sammlungen öffentlich zu machen, um zu vermeiden, dass im Brand Portal des Unternehmens eine große Anzahl öffentlicher Smart-Sammlungen von Benutzerinnen und Benutzern ohne Administratorrechte erstellt wird. Unternehmen können die Konfiguration **[!UICONTROL Erstellung öffentlicher Smart-Sammlungen zulassen]** in den **[!UICONTROL Allgemein]** Einstellungen im Admin-Tools-Bereich deaktivieren.
+   >Sie können Benutzerinnen und Benutzer ohne Administratorrechte daran hindern, Smart-Sammlungen öffentlich zu machen, um zu vermeiden, dass im Brand Portal des Unternehmens eine große Anzahl öffentlicher Smart-Sammlungen von Benutzerinnen und Benutzern ohne Administratorrechte erstellt wird. Unternehmen können die Konfiguration **[!UICONTROL Erstellung öffentlicher Smart-Sammlungen zulassen]** in den **[!UICONTROL Allgemeinen]** Einstellungen im Admin-Tools-Bereich deaktivieren.
 
    ![](assets/save_smartcollectionui.png)
 
@@ -172,8 +172,8 @@ So speichern Sie die Sucheinstellungen als Smart-Sammlung:
 
 ## Suchsammlung {#search-collection}
 
-Omnisearch wird für Sammlungen nicht unterstützt. Sie können jedoch Suchfilter anwenden, um die relevanten Sammlungen aus der Oberfläche [!UICONTROL Sammlungen] aufzulisten.
+OmniSearch wird für Sammlungen nicht unterstützt. Sie können jedoch Suchfilter anwenden, um die relevanten Sammlungen aus der Oberfläche [!UICONTROL Sammlungen] aufzulisten.
 
-Klicken Sie in der Oberfläche [!UICONTROL Sammlungen] auf das Überlagerungssymbol, um den Filterbereich in der linken Leiste zu öffnen. Wenden Sie einzelne oder mehrere Suchfilter aus den verfügbaren Filtern an (`modified date`, `access type` und `tags`). Es wird der relevanteste Satz von Sammlungen basierend auf den angewendeten Filtern aufgelistet.
+Klicken Sie in der Oberfläche [!UICONTROL Sammlungen] auf das Überlagerungssymbol, um den Filterbereich in der linken Leiste zu öffnen. Wenden Sie einzelne oder mehrere Suchfilter aus den verfügbaren Filtern an (`modified date`, `access type` und `tags`). Es wird die relevanteste Gruppe von Sammlungen basierend auf den angewendeten Filtern aufgelistet.
 
 ![](assets/collection-search.png)
