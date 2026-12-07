@@ -52,19 +52,19 @@ ht-degree: 97%
 ---
 # Neue Funktionen in Experience Manager Assets Brand Portal {#what-s-new-in-aem-assets-brand-portal}
 
-Mit Adobe Experience Manager Assets Brand Portal können Sie problemlos genehmigte Kreativ-Assets abrufen, kontrollieren und sicher an externe Parteien und interne Geschäftsbenutzer auf allen Geräten verteilen. Brand Portal ermöglicht eine effizientere Asset-Freigabe, schnellere Time-to-Market für Assets sowie verringerte Risiken von Nicht-Compliance und unbefugtem Zugriff. Adobe arbeitet daran, das Brand Portal-Gesamterlebnis zu verbessern. Nachfolgend erfahren Sie, welche Funktionen und Erweiterungen eingeführt werden.
+Mit Adobe Experience Manager Assets Brand Portal können Sie problemlos genehmigte Kreativ-Assets abrufen, kontrollieren und sicher an externe Parteien und interne Geschäftsbenutzer auf allen Geräten verteilen. Brand Portal ermöglicht eine effizientere Asset-Freigabe, schnellere Time-to-Market für Assets sowie verringerte Risiken von Nicht-Compliance und unbefugtem Zugriff. Adobe arbeitet daran, das Gesamterlebnis mit Brand Portal zu verbessern. Nachfolgend erfahren Sie, welche Funktionen und Erweiterungen eingeführt werden.
 
 ## Änderungen in Version 2026.01.01 {#what-changed-in-January-2026}
 
-Brand Portal 2026.01.01 ist eine interne Version, mit der die kritischen Probleme behoben werden. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
+Brand Portal 2026.01.01 ist eine interne Version, die Korrekturen für kritische Probleme enthält. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
 
 ## Änderungen in Version 2024.10.0 {#what-changed-in-October-2024}
 
-Brand Portal 2024.10.0 ist eine interne Version, mit der die kritischen Probleme behoben werden. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
+Brand Portal 2024.10.0 ist eine interne Version, die Korrekturen für kritische Probleme enthält. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
 
 ## Änderungen in Version 2024.02.0 {#what-changed-in-February-2024}
 
-Brand Portal 2024.02.0 ist eine interne Version, mit der die kritischen Probleme behoben werden. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
+Brand Portal 2024.02.0 ist eine interne Version, die Korrekturen für kritische Probleme enthält. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
 
 ## Änderungen in Version 2023.10.0 {#what-changed-in-October-2023}
 
@@ -197,7 +197,7 @@ For a new or migrated T2E orgnization, the users will have an organization speci
 
 ## Änderungen in Version 2021.06.0 {#what-changed-in-june-2021}
 
-Brand Portal 2021.06.0 ist eine interne Version, mit der kritische Probleme behoben werden: Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
+Brand Portal 2021.06.0 ist eine interne Version, die Korrekturen für kritische Probleme enthält. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
 
 
 ## Änderungen in Version 2021.02.0 {#what-changed-in-feb-2021}
@@ -207,7 +207,7 @@ Mit Brand Portal 2021.02.0 wurde AEM Assets as a Cloud Service um den Aktivierun
 >[!IMPORTANT]
 >
 > * Brand Portal befindet sich im Wartungsmodus. Alle neuen Produktinnovationen sind in [Content Hub](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/assets/content-hub/product-overview) verfügbar.
-> * Wenn Sie Brand Portal noch aktivieren müssen, wenden Sie sich mit Details zu Ihrem Anwendungsfall und anderen spezifischen Anforderungen an den Adobe-Support.
+> * Wenn Sie Brand Portal noch aktivieren müssen, wenden Sie sich mit Details zu Ihrem Anwendungsfall und anderen spezifischen Anforderungen an den Adobe-Support-Mitarbeiter.
 > * Brand Portal ist nicht mit [Assets Prime](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/assets/assets-prime) oder [Assets Ultimate](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/assets/assets-ultimate-overview) verfügbar. Für bestehende Kundinnen und Kunden von Assets as a Cloud Service, die bereits Zugriff auf Brand Portal haben, bleibt dieser jedoch bestehen, wenn sie zu Assets Ultimate wechseln.
 
 <!--
@@ -247,7 +247,7 @@ Zusätzlich zu den vorhandenen **[!UICONTROL Download-Einstellungen]** können d
 Earlier, all the asset renditions were directly downloaded in a zip folder in case of folder, collection, and bulk download of assets. As the **[!UICONTROL Download]** dialog box is skipped for folders or collections, there was no mechanism to control the downloading behaviour of the assets. Due to this, the users were finding it difficut to search for a particular asset rendition from a folder containing huge bunch of downloaded renditions. 
 -->
 
-Zuvor wurden alle Asset-Ausgabedarstellungen direkt in einen ZIP-Ordner heruntergeladen. Das Dialogfeld **[!UICONTROL Herunterladen]** wurde für Ordner und Sammlungen übersprungen. Es gab keine Methode zur Steuerung des Download-Verhaltens der Assets, sodass es schwierig war, in einer großen Anzahl von Downloads nach einer bestimmten Ausgabedarstellung zu suchen.
+Zuvor wurden alle Asset-Ausgabedarstellungen direkt in einen ZIP-Ordner heruntergeladen. Das Dialogfeld **[!UICONTROL Herunterladen]** wurde für Ordner und Sammlungen übersprungen. Es gab keine Möglichkeit, das Download-Verhalten der Assets zu steuern, sodass es schwierig war, unter vielen Downloads nach einer bestimmten Ausgabedarstellung zu suchen.
 
 Die Einstellung **[!UICONTROL Asset-Download]** bietet jetzt die Möglichkeit, beim Herunterladen von Ordnern, Sammlungen oder beim Massen-Download von Assets für jedes Asset einen eigenen Ordner zu erstellen.
 
@@ -294,7 +294,7 @@ If any of the **[!UICONTROL Custom Rendition]** or **[!UICONTROL System Renditio
 
 Im Dialogfeld **[!UICONTROL Download]** haben Benutzende folgende Möglichkeiten:
 
-* Anzeigen aller verfügbarer Ausgabedarstellungen eines Assets in der Download-Liste.
+* Anzeigen aller verfügbaren Ausgabedarstellungen eines Assets in der Download-Liste.
 * Ausschließen von Ausgabedarstellungen der Assets, die nicht heruntergeladen werden müssen.
 * Anwenden desselben Satzes von Ausgabedarstellungen auf alle ähnlichen Asset-Typen mit einem Klick.
 * Anwenden unterschiedlicher Sätze von Ausgabedarstellungen auf unterschiedliche Asset-Typen.
@@ -369,7 +369,7 @@ Siehe [Konfigurieren des Asset-Downloads](https://experienceleague.adobe.com/de/
 
 ## Änderungen in Version 6.4.7 {#what-changed-in-647}
 
-Brand Portal 6.4.7 führt den Dokument-Viewer ein, verbessert die Leistung beim Herunterladen von Assets und enthält wichtige Fehlerbehebungen. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
+Brand Portal 6.4.7 führt den Dokument-Viewer ein, verbessert das Erlebnis beim Herunterladen von Assets und enthält wichtige Fehlerbehebungen. Weitere Informationen finden Sie in den aktuellen [Brand Portal-Versionshinweisen](brand-portal-release-notes.md).
 
 <!--
 Brand Portal 6.4.7 release brings in the Document Viewer, leverages the Brand Portal administrators to configure asset download, and centers top customer requests. See latest [Brand Portal Release Notes](brand-portal-release-notes.md).
@@ -415,7 +415,7 @@ Basierend auf der Konfiguration bleibt der Download-Workflow für eigenständige
 
 ## Änderungen in Version 6.4.6 {#what-changed-in-646}
 
-In Brand Portal 6.4.6 wurde der Autorisierungskanal zwischen AEM Assets und Brand Portal geändert. Brand Portal wird jetzt von AEM Assets as a Cloud Service, AEM Assets 6.3 und höher unterstützt. In AEM Assets 6.3 und höher wurde Brand Portal zunächst in der klassischen Benutzeroberfläche mit dem alten OAuth-Gateway konfiguriert. Dieses Gateway verwendet den JWT-Token-Austausch, um ein IMS-Zugriffs-Token zur Autorisierung zu erhalten. AEM Assets wird jetzt mit Brand Portal über die Adobe-Entwicklerkonsole konfiguriert, die ein IMS-Token zur Authentifizierung Ihres Brand Portal-Mandanten abruft.
+In Brand Portal 6.4.6 wurde der Autorisierungskanal zwischen AEM Assets und Brand Portal geändert. Brand Portal wird jetzt in AEM Assets as a Cloud Service, AEM Assets 6.3 und höher unterstützt. In AEM Assets 6.3 und höher wurde Brand Portal zunächst in der klassischen Benutzeroberfläche mit dem alten OAuth-Gateway konfiguriert. Dieses Gateway verwendet den JWT-Token-Austausch, um ein IMS-Zugriffs-Token zur Autorisierung zu erhalten. AEM Assets wird jetzt mit Brand Portal über die Adobe Developer Console konfiguriert, die ein IMS-Token zur Autorisierung Ihres Brand Portal-Mandanten abruft.
 
 <!-- 
 The steps to configure integration are different depending on your AEM version, and whether you are configuring for the first-time, or upgrading the existing integration:
@@ -472,7 +472,7 @@ Mit Brand Portal 6.4.5 können externe Agenturen und Teams Inhalte in Brand Port
 
 Mit der Asset-Beschaffung können AEM-Benutzer (Administratoren/Benutzer ohne Administratorrechte) neue Ordner mit der zusätzlichen Eigenschaft **Asset-Beitrag** erstellen, um sicherzustellen, dass die neu erstellten Ordner von Brand Portal-Benutzern für die Übermittlung von Assets nutzbar sind. Dadurch wird automatisch ein Workflow ausgelöst, mit dem zwei weitere Unterordner namens „NEU“ und „FREIGEGEBEN“ im neu erstellten Ordner **Beiträge** erstellt werden.
 
-Die AEM-Benutzenden laden eine Zusammenfassung und Baseline-Assets in den Ordner **FREIGEGEBEN** hoch. Dann werden die im Beitragsordner erforderlichen Asset-Typen definiert, um sicherzustellen, dass Brand Portal-Benutzende über die erforderlichen Referenzinformationen verfügen. Die Admins können aktiven Brand Portal-Benutzenden anschließend Zugriff auf den Beitragsordner gewähren, bevor der neu erstellte **Beitragsordner** in Brand Portal veröffentlicht wird.
+Die AEM-Benutzenden laden eine Zusammenfassung und Baseline-Assets in den Ordner **FREIGEGEBEN** hoch. Sie definieren die im Beitragsordner erforderlichen Asset-Typen und stellen so sicher, dass Brand Portal-Benutzende über die erforderlichen Referenzinformationen verfügen. Die Admins können aktiven Brand Portal-Benutzenden anschließend Zugriff auf den Beitragsordner gewähren, bevor der neu erstellte **Beitragsordner** in Brand Portal veröffentlicht wird.
 
 
 Nachdem die Person Inhalte zum Ordner **NEU** hinzugefügt hat, kann sie den Beitragsordner wieder in der AEM-Autorenumgebung veröffentlichen. Bitte beachten Sie, dass es einige Minuten dauern kann, bis der Import abgeschlossen ist und die neu veröffentlichten Inhalte in AEM Assets angezeigt werden.
@@ -487,7 +487,7 @@ Darüber hinaus bleiben alle vorhandenen Funktionen unverändert. Brand Portal-B
 
 ### Hochladen von Assets in den Beitragsordner {#upload-assets-in-bp}
 
-Brand Portal-Benutzer mit entsprechender Berechtigung können einzelne Assets oder Ordner mit mehreren Assets (.zip-Datei) in den Beitragsordner hochladen. Ein Benutzer kann mehrere Assets in einen Asset-Beitragsordner hochladen. Es kann jedoch jeweils nur ein Ordner erstellt werden.
+Brand Portal-Benutzende mit entsprechenden Berechtigungen können einzelne Assets oder einen Ordner (.zip-Datei) mit mehreren Assets in den Beitragsordner hochladen. Ein Benutzer kann mehrere Assets in einen Asset-Beitragsordner hochladen. Es kann jedoch jeweils nur ein Ordner erstellt werden.
 
 Brand Portal-Benutzer können nur Assets in den Unterordner **NEU** hochladen. Der Ordner **FREIGEGEBEN** dient zur Verteilung von Anforderungen und Grundlinien-Assets.
 
@@ -529,7 +529,7 @@ Beispiel: Wenn Ihr Suchformular in Brand Portal das Eigenschaftsprädikat für T
 
 In Brand Portal können Sie das Sternchen (&#42;) mit einem Teil eines Worts in Ihrer Suchabfrage verwenden.
 
-Wenn Sie sich nicht sicher sind, welche Wörter im gesuchten Satz enthalten sind, können Sie eine Suche mit Platzhalter verwenden, um die Lücken in der Suchabfrage zu füllen.
+Wenn Sie sich nicht sicher sind, welche Wörter in der gesuchten Phrase vorkommen, können Sie eine Platzhaltersuche verwenden, um die Lücken in Ihrer Suchanfrage zu füllen.
 
 Beispielsweise werden durch die Angabe von **kletter&#42;** alle Assets zurückgegeben, deren Titelphrase Wörter enthält, die mit den Zeichen **kletter** beginnen, wenn das Suchformular in Brand Portal das Eigenschaftsprädikat für Teilsuche auf Asset-Titel anwendet.
 
@@ -551,7 +551,7 @@ Auch gilt Folgendes:
 
 Mit Brand Portal 6.4.3 werden ein alternativer Alias für Zugriffs-URLs, eine neue Ordnerhierarchie und Verbesserungen bei der Videounterstützung eingeführt. Außerdem werden geplante Veröffentlichungen von AEM Author in Brand Portal und weitere Betriebsverbesserungen eingeführt sowie Kundenwünsche berücksichtigt.
 
-### Ordnerhierarchienavigation für Benutzer ohne Administratorrechte
+### Navigation in der Ordnerhierarchie für Benutzende ohne Administratorrechte
 
 Administratoren können jetzt konfigurieren, wie Ordner für Benutzer ohne Administratorrechte (Bearbeiter, Betrachter und Gastbenutzer) bei der Anmeldung angezeigt werden. Die Konfiguration [Ordnerhierarchie aktivieren](../using/brand-portal-general-configuration.md) wird in den **Allgemeinen Einstellungen** im Admin-Tools-Bereich hinzugefügt. Wenn die Konfiguration:
 
@@ -560,7 +560,7 @@ Administratoren können jetzt konfigurieren, wie Ordner für Benutzer ohne Admin
 
 ![](assets/enable-folder-hierarchy.png)
 
-Wenn die Funktion [Ordnerhierarchie aktivieren](../using/brand-portal-general-configuration.md) aktiviert ist, können Sie besser zwischen verschiedenen Ordnern mit demselben Namen unterscheiden, die über verschiedene Hierarchien freigegeben werden. Bei der Anmeldung sehen Nicht-Administratoren nun die virtuellen übergeordneten (und untergeordneten) Ordner der freigegebenen Ordner.
+Wenn die Funktion [Ordnerhierarchie aktivieren](../using/brand-portal-general-configuration.md) aktiviert ist, können Sie besser zwischen verschiedenen Ordnern mit demselben Namen unterscheiden, die über verschiedene Hierarchien freigegeben werden. Bei der Anmeldung sehen Benutzende ohne Administratorrechte nun die virtuellen übergeordneten Ordner (und deren übergeordnete Ordner) der freigegebenen Ordner.
 
 ![](assets/disabled-folder-hierarchy1-2.png)
 
@@ -628,7 +628,7 @@ Entsprechend können veröffentlichte Assets zu einem späteren Zeitpunkt aus de
 
 [![](assets/see-the-guide.png)](../using/brand-portal.md#tenantaliasforportalurl)
 
-### Konfigurierbarer Mandantenalias in URL
+### Konfigurierbarer Mandantenalias in der URL
 
 Unternehmen können ihre Portal-URL mit einem alternativen Präfix in der URL anpassen. Um einen Alias für den Mandantenamen in der vorhandenen Portal-URL zu erhalten, müssen Unternehmen sich mit dem Adobe-Support in Verbindung setzen.
 
@@ -656,11 +656,11 @@ Brand Portal 6.4.2 bietet Funktionen für die Asset-Verteilung in Organisationen
 
 ![](assets/bp-login-screen-1.png)
 
-AEM Brand Portal gestattet den Gastzugang für das Portal. Gastbenutzende benötigen keine Anmeldeinformationen, um das Portal aufzurufen, und können auf sämtliche öffentliche Ordner und Sammlungen zugreifen und diese herunterladen. Gastbenutzer können Assets zu ihrer Lightbox (private Sammlung) hinzufügen und diese herunterladen. Sie können auch die Smart-Tag-Suche und die von Admins festgelegten Sucheigenschaften anzeigen. In der Gastsitzung können Benutzerinnen und Benutzer keine Sammlungen und gespeicherten Suchen erstellen oder diese weitergeben, nicht auf Einstellungen für Ordner und Sammlungen zugreifen und keine Assets als Links teilen.
+AEM Brand Portal gestattet Gastzugang zum Portal. Gastbenutzende benötigen keine Anmeldeinformationen, um das Portal aufzurufen, und können auf sämtliche öffentliche Ordner und Sammlungen zugreifen und diese herunterladen. Gastbenutzer können Assets zu ihrer Lightbox (private Sammlung) hinzufügen und diese herunterladen. Sie können auch die Smart-Tag-Suche und die von Admins festgelegten Sucheigenschaften anzeigen. In der Gastsitzung können Benutzerinnen und Benutzer keine Sammlungen und gespeicherten Suchen erstellen oder diese weitergeben, nicht auf Einstellungen für Ordner und Sammlungen zugreifen und keine Assets als Links teilen.
 
 In einer Organisation sind mehrere gleichzeitige Gastsitzungen zulässig, die jedoch auf 10 % des Gesamtbenutzerkontingents pro Organisation beschränkt sind.
 
-Eine Gastsitzung bleibt für zwei Stunden aktiv. Infolgedessen wird der Status der Lightbox auch bis zwei Stunden nach Beginn der Sitzung beibehalten. Nach zwei Stunden muss die Gastsitzung neu gestartet werden, d. h. der Lightbox-Status geht verloren.
+Eine Gastsitzung bleibt für zwei Stunden aktiv. Infolgedessen wird der Status der Lightbox auch bis zwei Stunden nach Beginn der Sitzung beibehalten. Nach zwei Stunden muss die Gastsitzung neu gestartet werden, wodurch der Lightbox-Status verloren geht.
 
 ### Beschleunigte Downloads
 
@@ -676,7 +676,7 @@ Weitere Informationen zu Voraussetzungen und Schritten zur Fehlerbehebung beim s
 
 Es wurde ein neuer Bericht zum Nachverfolgen von Benutzeranmeldungen eingeführt. Der Bericht **Benutzeranmeldungen** bietet Organisationen die Möglichkeit, die delegierten Admins und andere Benutzer von Brand Portal zu überwachen und zu kontrollieren.
 
-Der Bericht enthält den Anzeigenamen, die E-Mail-IDs, die Rollen (Admin, Betrachter, Bearbeiter, Gast), die Gruppen, Angaben zur letzten Anmeldung, den Aktivitätsstatus und die Anzahl der Anmeldungen von jeder Person seit der Bereitstellung von Brand Portal 6.4.2 bis zum Zeitpunkt der Berichterstellung. Admins können den Bericht als CSV-Datei exportieren. Der Bericht „Benutzeranmeldungen“ gestattet Organisationen in Verbindung mit anderen Berichten eine genauere Überwachung der Benutzerinteraktionen mit den genehmigten Brand-Ressourcen und gewährleistet so die Einhaltung von Vorschriften der Corporate Compliance Offices.
+Der Bericht enthält den Anzeigenamen, die E-Mail-IDs, die Rollen (Admin, Betrachter, Bearbeiter, Gast), die Gruppen, Angaben zur letzten Anmeldung, den Aktivitätsstatus und die Anzahl der Anmeldungen von jeder Person seit der Bereitstellung von Brand Portal 6.4.2 bis zum Zeitpunkt der Berichterstellung. Admins können den Bericht als .csv exportieren. Der Bericht „Benutzeranmeldungen“ gestattet Organisationen in Verbindung mit anderen Berichten eine genauere Überwachung der Benutzerinteraktionen mit den genehmigten Brand-Ressourcen und gewährleistet so die Einhaltung von Vorschriften der Corporate Compliance Offices.
 
 ![](assets/user-logins-1.png)
 
@@ -687,8 +687,8 @@ Admins können den Zugriff auf Original-Bilddateien einschränken und den Zugrif
 ![](assets/access-original-rend-1.png)
 
 * Standardmäßig sind alle Benutzenden berechtigt, Original-Ausgabedarstellungen herunterzuladen, da die Option „Zugriff auf Original“ für alle aktiviert ist.
-* Admins müssen die Auswahl der entsprechenden Kontrollkästchen deaktivieren, um zu verhindern, dass eine Gruppe von Benutzenden auf Original-Ausgabeformate zugreift.
-* Wenn eine Benutzerin oder ein Benutzer mehreren Gruppen angehört, aber nur eine der Gruppen über Einschränkungen verfügt, gelten die Einschränkungen generell für diese Person.
+* Admins müssen die entsprechenden Kontrollkästchen deaktivieren, um zu verhindern, dass eine Gruppe von Benutzenden auf Original-Ausgabedarstellungen zugreift.
+* Wenn Benutzende mehreren Gruppen angehören, aber nur eine der Gruppen über Einschränkungen verfügt, gelten die Einschränkungen für diese Benutzenden.
 * Die Einschränkungen gelten jedoch nicht für Admins, auch wenn sie Mitglieder von eingeschränkten Gruppen sind.
 * Die Berechtigungen des Benutzers, der Assets als Link freigibt, gelten auch für die Benutzer, die die Assets über die freigegebenen Links herunterladen.
 
@@ -696,7 +696,7 @@ Admins können den Zugriff auf Original-Bilddateien einschränken und den Zugrif
 
 Auf den Karten von Ordnern in der Kartenansicht werden für Benutzende ohne Administratorrechte (Bearbeiter, Betrachter und Gastbenutzer) jetzt Informationen zur Ordnerhierarchie angezeigt. Diese Funktion informiert die Benutzenden über den Speicherort der Ordner, auf die sie zugreifen, in Bezug auf die übergeordnete Hierarchie.
 
-Informationen zur Ordnerhierarchie sind insbesondere bei der Unterscheidung von Ordnern hilfreich, deren Namen identisch sind mit Namen anderer freigegebener Ordner in einer anderen Ordnerhierarchie. Wenn Benutzende ohne Administratorrechte nicht die Ordnerstruktur der für sie freigegebenen Assets berücksichtigen, können Assets/Ordner mit denselben Namen für Verwirrung sorgen.
+Informationen zur Ordnerhierarchie sind insbesondere bei der Unterscheidung von Ordnern hilfreich. deren Namen identisch sind mit Namen anderer freigegebener Ordner in einer anderen Ordnerhierarchie. Wenn Benutzende ohne Administratorrechte die Ordnerstruktur der für sie freigegebenen Assets nicht kennen, können Assets/Ordner mit denselben Namen für Verwirrung sorgen.
 
 * Die auf den entsprechenden Karten angezeigten Pfade werden so gekürzt, dass sie zu den Kartengrößen passen. Die Benutzenden können den vollständigen Pfad jedoch in einer QuickInfo sehen, wenn sie den Mauszeiger über den verkürzten Pfad bewegen.
 
@@ -710,8 +710,8 @@ Die Listenansicht zeigt allen Benutzenden von Brand Portal den Ordnerpfad der As
 
 Brand Portal stellt Benutzenden ohne Administratorrechte (Bearbeiter, Betrachter und Gastbenutzer) mit der Option „Überblick“ eine Funktion zum Anzeigen von Asset-Eigenschaften von ausgewählten Assets/Ordnern bereit. Die Option „Überblick“ finden Sie an folgenden Stellen:
 
-1. In der Symbolleiste am oberen Rand des ausgewählten Assets/Ordners.
-2. In der Dropdown-Liste des ausgewählten Leistenselektors.
+1. In der Symbolleiste oben, wenn ein Asset/Ordner ausgewählt wird.
+2. In der Dropdown-Liste bei Auswahl des Leistenselektors.
 
 Bei Auswahl der Option „Überblick“ bei ausgewähltem Asset/Ordner können die Benutzenden den Titel, den Pfad und den Zeitpunkt der Asset-Erstellung sehen. Wohingegen die Benutzenden bei Auswahl der Option „Überblick“ auf der Asset-Detailseite die Metadaten des Assets sehen können.
 
@@ -724,7 +724,7 @@ Bei Auswahl der Option „Überblick“ bei ausgewähltem Asset/Ordner können d
 Für Admins wurden sechs neue Konfigurationen hinzugefügt, um folgende Funktionen für bestimmte Mandanten zu aktivieren/deaktivieren:
 
 * Zulassen des Gastzugangs
-* Zulassen, dass Benutzende Zugriff auf Brand Portal anfordern
+* Benutzenden ermöglichen, Zugriff auf Brand Portal anzufordern
 * Zulassen, dass Admins Assets in Brand Portal löschen
 * Zulassen der Erstellung öffentlicher Sammlungen
 * Zulassen der Erstellung öffentlicher Smart-Sammlungen
@@ -742,7 +742,7 @@ Seit Brand Portal 6.4.2 wird die alte OAuth-Schnittstelle (`https://legacy-oaut
 
 ## Verbesserungen bei der Suche
 
-Admins können die Eigenschaftsprädikate so konfigurieren, dass nicht zwischen Groß- und Kleinschreibung unterschieden wird, indem sie das aktualisierte Eigenschaftsprädikat nutzen. Dieses verfügt über ein Kontrollkästchen zum Ignorieren von Groß- und Kleinschreibung. Die Option ist für ein Eigenschaftsprädikat und für ein Eigenschaftsprädikat mit mehreren Werten verfügbar.\
+Admins können die Eigenschaftsprädikate so konfigurieren, dass nicht zwischen Groß- und Kleinschreibung unterschieden wird, indem sie das aktualisierte Eigenschaftsprädikat verwenden, das über ein Kontrollkästchen für „Groß-/Kleinschreibung ignorieren“ verfügt. Die Option ist für ein Eigenschaftsprädikat und für ein Eigenschaftsprädikat mit mehreren Werten verfügbar.\
 Eine Suche, bei der nicht zwischen Groß- und Kleinschreibung unterschieden wird, ist vergleichsweise langsamer als die Standardsuche nach Eigenschaftsprädikat. Wenn es im Suchfilter zu viele Prädikate gibt, bei denen nicht zwischen Groß- und Kleinschreibung unterschieden wird, kann sich die Suche verlangsamen. Adobe empfiehlt, die Suche ohne Unterscheidung der Groß-/Kleinschreibung umsichtig zu verwenden.
 
 ## Änderungen in Version 6.4.1 {#what-changed-in-2}
@@ -779,8 +779,8 @@ Brand Portal 6.4.1 ist eine Plattform-Upgrade-Version. Es werden mehrere neue Fu
 
 ### Verbesserungen bei der Suche
 
-* Neue Funktion hinzugefügt, um nach der Navigation zu einem Suchergebnis-Eintrag an dieselbe Position in den Suchergebnissen zurückzukehren, ohne die Suchabfrage neu starten zu müssen.
-* Neuer Zähler für Suchergebnisse, um die Anzahl der Suchergebnisse anzuzeigen.
+* Es wurde eine neue Funktion hinzugefügt, mit der Sie nach der Navigation zu einem Suchergebnis zur selben Position in den Suchergebnissen zurückkehren können, ohne die Suchanfrage erneut auszuführen.
+* Es wurde ein neuer Zähler für Suchergebnisse bereitgestellt, um die Anzahl der Suchergebnisse anzuzeigen.
 * Verbesserter Suchfilter für Dateitypen mit der Möglichkeit, Suchergebnisse basierend auf differenzierten MIME-Typen wie .jpg, .png und .psd zu filtern, anstatt lediglich weiter gefasste Kategorien wie Bilder, Dokumente, Multimedia zu verwenden.
 * Erweiterter Suchfilter für Sammlungen mit genauen Zeitstempeln anstelle der bisherigen Zeitschiebereglerfunktion.
 * Es wurden neue Filter für den Zugriffstyp eingeführt, um nach öffentlichen und nicht öffentlichen Sammlungen zu suchen.
@@ -807,7 +807,7 @@ Brand Portal 6.4.1 ist eine Plattform-Upgrade-Version. Es werden mehrere neue Fu
 ### Erweiterte Berichterstellungsfunktionen
 
 **Neuer Bericht zur Link-Freigabe**
-Es wurde ein neuer Bericht eingeführt, der Informationen zu freigegebenen Links bereitstellt. Der Bericht zur Link-Freigabe führt alle URLs zu Assets auf, die für interne und externe Benutzende im Unternehmen freigegeben wurden. Er bezieht sich dabei auf Benutzende im gesamten Unternehmen innerhalb des angegebenen Zeitraums. Zusätzlich enthält der Bericht Informationen zum Zeitpunkt der Link-Freigabe und zu dessen Ablaufdatum sowie dazu, wer den Link freigegeben hat.
+Es wurde ein neuer Bericht eingeführt, der Informationen zu freigegebenen Links bereitstellt. Der Bericht zur Link-Freigabe führt alle URLs zu Assets auf, die für interne und externe Benutzende im Unternehmen freigegeben wurden. Der Bericht umfasst Benutzende im gesamten Unternehmen innerhalb des angegebenen Zeitraums. Zusätzlich enthält der Bericht Informationen zum Zeitpunkt der Link-Freigabe und zu dessen Ablaufdatum sowie dazu, wer den Link freigegeben hat.
 
 ![](assets/navigatereport.png)
 
@@ -819,7 +819,7 @@ Der Verwendungsbericht wurde jetzt mit anderen Berichten konsolidiert und kann v
 **Verbessertes Benutzererlebnis für das Reporting**
 Die Benutzeroberfläche für das Reporting in Brand Portal ist intuitiver geworden und bietet Unternehmen mehr Kontrolle. Administratoren können nicht mehr nur verschiedene Berichte erstellen, sondern auch zuvor generierte Berichte erneut aufrufen und diese herunterladen oder löschen, da sie in Brand Portal gespeichert sind.
 
-Alle Berichte können durch das Hinzufügen oder Entfernen standardmäßiger Spalten angepasst werden. Darüber hinaus können den Berichten „Download”, „Ablauf“ und „Veröffentlichen“ benutzerdefinierte Spalten hinzugefügt werden, um deren Granularität zu steuern.
+Jeder der erstellten Berichte kann durch das Hinzufügen oder Entfernen standardmäßiger Spalten angepasst werden. Darüber hinaus können den Berichten „Download“, „Ablauf“ und „Veröffentlichen“ benutzerdefinierte Spalten hinzugefügt werden, um deren Granularität zu steuern.
 
 ### Verbesserte Admin-Tools
 
@@ -835,7 +835,7 @@ Verbesserte Eigenschaftenauswahl in den Admin-Tools für Metadaten, Suche und Be
 
 ## Änderungen in Version 6.3.2 {#what-changed-in-3}
 
-Brand Portal 6.3.2 enthält neue und erweiterte Funktionen, die die wichtigsten Kundenanfragen erfüllen und eine allgemeine Performance-Steigerung bringen.
+Brand Portal 6.3.2 enthält neue und erweiterte Funktionen, die auf die wichtigsten Anfragen der Kundschaft und allgemeine Leistungsverbesserungen ausgerichtet sind.
 
 ### Anfordern von Zugriff auf Brand Portal {#request-access-to-brand-portal}
 
@@ -849,7 +849,7 @@ Weitere Informationen finden Sie unter [Anfordern von Zugriff auf Brand Portal](
 
 ### Erweiterung des Berichts über heruntergeladene Assets {#enhancement-in-the-assets-downloaded-report}
 
-Der Bericht zu heruntergeladenen Assets enthält jetzt die Anzahl der Asset-Downloads pro Benutzerin bzw. Benutzer innerhalb des angegebenen Datums- und Zeitbereichs. Die Benutzenden können diesen Bericht im .csv-Format herunterladen und Daten wie die Gesamtzahl der Downloads für ein lizenziertes Asset kompilieren.
+Der Bericht zu heruntergeladenen Assets enthält jetzt die Anzahl der Asset-Downloads pro Benutzerin bzw. Benutzer innerhalb des angegebenen Datums- und Zeitbereichs. Die Benutzenden können diesen Bericht im CSV-Format herunterladen und Daten wie die Gesamtzahl der Downloads für ein lizenziertes Asset zusammenstellen.
 
 ![](assets/reports_download_downloaded_by.png)
 
@@ -887,7 +887,7 @@ Brand Portal 6.3.1 enthält neue und erweiterte Funktionen, die die Abstimmung v
 
 ### Aktualisierte Benutzeroberfläche {#upgraded-user-interface}
 
-Um das Brand Portal-Benutzererlebnis an AEM anzupassen, vollzieht Adobe einen Übergang zur Coral 3-Benutzeroberfläche. Durch diese Änderung wird die allgemeine Benutzerfreundlichkeit, einschließlich Navigation und Darstellung, verbessert.
+Um das Anwendererlebnis von Brand Portal an AEM anzugleichen, vollzieht Adobe einen Übergang zur Coral 3-Benutzeroberfläche. Durch diese Änderung wird die allgemeine Benutzerfreundlichkeit, einschließlich Navigation und Darstellung, verbessert.
 
 #### Erweiterte Funktionen für die Navigation {#enhanced-navigational-experience}
 
@@ -917,7 +917,7 @@ Um das Brand Portal-Benutzererlebnis an AEM anzupassen, vollzieht Adobe einen Ü
 
 ### Erweiterte Funktionen zum Suchen {#enhanced-search-experience}
 
-* Die neue Omnisearch-Funktion ermöglicht mithilfe automatischer Vorschläge beim Eingeben der Suchschlüsselwörter den schnellen Zugriff auf relevante Inhalte, Funktionen oder Tags. Omnisearch ist für alle Suchfunktionen verfügbar:
+* Die neue Omnisearch-Funktion ermöglicht mithilfe automatischer Vorschläge beim Eingeben der Suchschlüsselwörter den schnellen Zugriff auf relevante Inhalte, Funktionen oder Tags. Omnisearch ist für alle Suchfunktionen verfügbar.
 
 ![](assets/omnisearch_whatsnew.png)
 
@@ -925,7 +925,7 @@ Um das Brand Portal-Benutzererlebnis an AEM anzupassen, vollzieht Adobe einen Ü
 
 ![](assets/omnisearch_withfilters.png)
 
-* Dank der neuen auf Asset-Bewertungen basierenden Suche können Sie anhand der in AEM Assets veröffentlichten Bewertungen (sofern verfügbar) nach Assets suchen.
+* Dank der neuen auf Asset-Bewertungen basierenden Suche können Sie nach Assets mit Bewertungen suchen, wenn sie aus AEM Assets veröffentlicht wurden.
 * Die neue Suchfunktion für mehrere Werte akzeptiert die Eingabe mehrerer Suchbegriffe mit dem Operator UND, um die Suche nach Assets zu beschleunigen.
 * Mit der neuen Suchoptimierungsfunktion können Sie die Suchrelevanz verbessern, sodass bestimmte Assets oben in den Suchergebnissen angezeigt werden.
 * Mit der neuen pfadbasierten Suchfunktion können Sie den Pfad zu einem verschachtelten Ordner angeben, um Assets in diesem Ordner suchen zu können.
@@ -936,7 +936,7 @@ Wenn Bilder mit Smart-Tags aus AEM Assets in Brand Portal veröffentlicht werden
 
 ### Erweiterte Funktionen für Downloads {#enhanced-downloading-experience}
 
-Nach dem Herunterladen eines verschachtelten Ordners können Sie die ursprüngliche Ordnerhierarchie beibehalten. Die Assets in einem verschachtelten Ordner können in einem einzigen Ordner heruntergeladen werden. Das Heruntergeladen in separaten Ordnern ist nicht mehr erforderlich.
+Nach dem Herunterladen eines verschachtelten Ordners können Sie die ursprüngliche Ordnerhierarchie beibehalten. Die Assets in einem verschachtelten Ordner können statt in separaten Ordnern in einen einzigen Ordner heruntergeladen werden.
 
 ### Verbesserte Leistung {#improved-performance}
 
